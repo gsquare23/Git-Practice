@@ -1,4 +1,1 @@
-# My Automation Framework
-
-This is my Selenium automation framework.
-This is from Garvit
+This is the MAIN branch version.
